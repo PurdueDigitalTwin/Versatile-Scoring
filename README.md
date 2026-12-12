@@ -69,7 +69,7 @@ data somewhere else.
 
 ```bash
 export NAVSIM_WORKSPACE=/path/to/navsim_workspace
-git clone https://github.com/mrbyflyg/Versatile-Scoring.git $NAVSIM_WORKSPACE/versatile_training
+git clone https://github.com/PurdueDigitalTwin/Versatile-Scoring.git $NAVSIM_WORKSPACE/versatile_training
 mkdir -p $NAVSIM_WORKSPACE/dataset
 ```
 
